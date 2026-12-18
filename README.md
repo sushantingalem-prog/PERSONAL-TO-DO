@@ -184,9 +184,3 @@ Open the URL printed by Vite (typically `http://localhost:5173`).
 ![Profile Settings](screenshots/profile.png)
 
 ---
-
-## Live Demo (Optional)
-
-- **Frontend (Netlify):** `<!-- Add deployed URL if hosted -->`
-- **Backend API (Render):** `<!-- Add deployed URL if hosted -->`
-
