@@ -108,7 +108,7 @@ Create `frontend/.env` from `frontend/.env.example`:
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sushantingalem-prog/PERSONAL-TO-DO.git
 cd <repo-folder>
 ```
 
